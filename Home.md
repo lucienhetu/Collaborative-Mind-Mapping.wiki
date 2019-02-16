@@ -16,6 +16,11 @@ GETTING STARTED
 Copy all files to project dir
 
 **Start Horizon and RethinkDB server in dev mode**: hz serve app1 --dev
-ref: (http://horizon.io/docs/getting-started/#start-the-server)
 
 **Look at result**: Browse at the URL shown by the previous command (probably http://localhost:8081)
+
+REFERENCES
+* http://horizon.io/docs/getting-started/#start-the-server
+*
+*
+*
