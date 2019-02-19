@@ -16,7 +16,7 @@ GETTING STARTED
 **Create an empty horizon project**: hz init app1
 This command will create the app1/.hz folder (http://horizon.io/docs/getting-started/#initialize-an-example-application)
 
-Copy all files into the app1 folder
+Copy all files from https://github.com/lucienhetu/my-mind to the app1 folder
 
 **Start Horizon and RethinkDB server in dev mode**: hz serve app1 --dev
 
