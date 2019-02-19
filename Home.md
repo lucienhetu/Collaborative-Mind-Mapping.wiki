@@ -13,14 +13,15 @@ GETTING STARTED
 
 **Create a project directory somewhere**: md /path_to/project_dir
 
-Copy all files to project dir
+**Create an empty horizon project**: hz init app1
+This command will create the app1/.hz folder (http://horizon.io/docs/getting-started/#initialize-an-example-application)
+
+Copy all files into the app1 folder
 
 **Start Horizon and RethinkDB server in dev mode**: hz serve app1 --dev
 
 **Look at result**: Browse at the URL shown by the previous command (probably http://localhost:8081)
 
 REFERENCES
+* http://horizon.io/docs/getting-started/#initialize-an-example-application
 * http://horizon.io/docs/getting-started/#start-the-server
-*
-*
-*
