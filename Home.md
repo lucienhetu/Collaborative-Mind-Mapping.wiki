@@ -10,12 +10,18 @@ MIDDLE TIER: node.js + Horizon (act as expose API/functions to front-end applica
 FRONT-END: Javascript + HTML
 
 D E P L O Y  T H E   C O M P O N E N T S
+
 (These instructions are written for Windows)
+
 **Install node.js**
+
 **Install RethinkDB**
+
 Complete the wizard, then move rethinkdb.exe under c:\Windows
+
 **Install Horizon using node.js**
-Open a command line and run "npm install -g horizon"
+- Open a command line and run "npm install -g horizon"
+
 **Testing everything installed successfully**
 - Create a folder: c:\path_to\_your_project\_directory
 - Create a basic horizon project
