@@ -37,7 +37,7 @@ Download the installation package for Windows, go through all the questions of t
 
 -Open a browser and navigate to http://127.0.0.1/8181, a scrolling message will/should appear.
 
-everything is working? Well celebrate, then delete everything under _directory, and finally copy all files from https://github.com/lucienhetu/my-mind?files=1 to _directory
+everything is working? Well celebrate, then delete everything under _directory, copy all files from https://github.com/lucienhetu/my-mind?files=1 to _directory, run "hz serve _directory", the browse and navigate to http://127.0.0.1:8181/?id=nodes
 
 REFERENCES
 * http://horizon.io/docs/getting-started/#initialize-an-example-application
