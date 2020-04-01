@@ -2,8 +2,11 @@ GETTING STARTED
 ===========
 
 O V E R V I E W
+
 BACK-END: rethinkDB (realtime database JSON-based)
+
 MIDDLE TIER: node.js + Horizon (act as expose API/functions to front-end application) 
+
 FRONT-END: Javascript + HTML
 
 D E P L O Y  T H E   C O M P O N E N T S
@@ -24,8 +27,8 @@ Open a command line and run "npm install -g horizon"
 - Start the server
   - open a command line
   - cd to the folder hosting the folder previously created (cd c:\path_to\_your_project\)
-  - run "hz serve _directory --dev" (note: 
--Open a browser and navigate to http://127.0.0.1/8181. A scrolling message will/should appear.
+  - run "hz serve _directory --dev" (note: some instructions will appear)
+-Open a browser and navigate to http://127.0.0.1/8181, a scrolling message will/should appear.
 
 REFERENCES
 * http://horizon.io/docs/getting-started/#initialize-an-example-application
