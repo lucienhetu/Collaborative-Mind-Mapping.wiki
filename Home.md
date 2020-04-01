@@ -1,26 +1,31 @@
 GETTING STARTED
 ===========
 
-**Install Homebrew**: /usr/bin/ruby -e "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/master/install)"
+O V E R V I E W
+BACK-END: rethinkDB (realtime database JSON-based)
+MIDDLE TIER: node.js + Horizon (act as expose API/functions to front-end application) 
+FRONT-END: Javascript + HTML
 
-**Install RethinkDB using brew**: brew update && brew install rethinkDB
-
-(Don't Run rethinkDB as a service)
-
-**Install Node.js**: brew install node
-
-**Install horizon using Node.js**: npm install -g horizon
-
-**Create a project directory somewhere**: md /path_to/project_dir
-
-**Create an empty horizon project**: hz init app1
-This command will create the app1/.hz folder (http://horizon.io/docs/getting-started/#initialize-an-example-application)
-
-Copy all files from https://github.com/lucienhetu/my-mind to the app1 folder
-
-**Start Horizon and RethinkDB server in dev mode**: hz serve app1 --dev
-
-**Look at result**: Browse at the URL shown by the previous command (probably http://localhost:8081)
+D E P L O Y  T H E   C O M P O N E N T S
+(These instructions are written for Windows)
+**Install node.js**
+**Install RethinkDB**
+Complete the wizard, then move rethinkdb.exe under c:\Windows
+**Install Horizon using node.js**
+Open a command line and run "npm install -g horizon"
+**Testing everything installed successfully**
+- Create a folder: c:\path_to\_your_project\_directory
+- Create a basic horizon project
+  - open a command line
+  - cd to the folder hosting the folder previously created (cd c:\path_to\_your_project\)
+  - deploy a basic project
+    - run "hz init _directory",  _directory being the folder previously created (note: http://horizon.io/docs/getting-started/#initialize-an-example-application)
+    - copy all files from https://github.com/lucienhetu/my-mind to _directory,   _directory being the folder previously created 
+- Start the server
+  - open a command line
+  - cd to the folder hosting the folder previously created (cd c:\path_to\_your_project\)
+  - run "hz serve _directory --dev" (note: 
+-Open a browser and navigate to http://127.0.0.1/8181. A scrolling message will/should appear.
 
 REFERENCES
 * http://horizon.io/docs/getting-started/#initialize-an-example-application
