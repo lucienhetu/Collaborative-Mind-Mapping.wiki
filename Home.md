@@ -29,7 +29,7 @@ Download the installation package for Windows, go through all the questions of t
   - open a command line
   - cd to the folder hosting the folder previously created (cd c:\path_to\_your_project\)
   - deploy a basic project
-    - run "hz init _directory",  _directory being the folder previously created (note: http://horizon.io/docs/getting-started/#initialize-an-example-application)
+    - run "hz init _directory",  _directory being the folder previously created
 - Start the server
   - open a command line
   - cd to the folder hosting the folder previously created (cd c:\path_to\_your_project\)
