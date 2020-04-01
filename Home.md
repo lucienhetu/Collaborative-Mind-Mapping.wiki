@@ -23,7 +23,7 @@ Download the installation package for Windows, go through all the questions of t
 **Install Horizon using node.js**
 - Open a command line and run "npm install -g horizon"
 
-**Testing everything installed successfully**
+**Testing everything is working**
 - Create a folder: c:\path_to\_your_project\_directory
 - Create a basic horizon project
   - open a command line
