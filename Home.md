@@ -9,11 +9,12 @@ MIDDLE TIER: node.js + Horizon (act as expose API/functions to front-end applica
 
 FRONT-END: Javascript + HTML
 
-D E P L O Y  T H E   C O M P O N E N T S
+D E P L O Y.  T H E.   C O M P O N E N T S.
 
 (These instructions are written for Windows)
 
 **Install node.js**
+If you are here, you know how.
 
 **Install RethinkDB**
 
