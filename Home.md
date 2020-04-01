@@ -30,12 +30,14 @@ Download the installation package for Windows, go through all the questions of t
   - cd to the folder hosting the folder previously created (cd c:\path_to\_your_project\)
   - deploy a basic project
     - run "hz init _directory",  _directory being the folder previously created (note: http://horizon.io/docs/getting-started/#initialize-an-example-application)
-    - copy all files from https://github.com/lucienhetu/my-mind to _directory,   _directory being the folder previously created 
 - Start the server
   - open a command line
   - cd to the folder hosting the folder previously created (cd c:\path_to\_your_project\)
   - run "hz serve _directory --dev" (note: some instructions will appear)
+
 -Open a browser and navigate to http://127.0.0.1/8181, a scrolling message will/should appear.
+
+everything is working? Well celebrate, then delete everything under _directory, and finally copy all files from https://github.com/lucienhetu/my-mind to _directory
 
 REFERENCES
 * http://horizon.io/docs/getting-started/#initialize-an-example-application
