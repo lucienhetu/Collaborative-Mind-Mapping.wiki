@@ -44,5 +44,5 @@ Download the installation package for Windows, go through all the questions of t
 everything is working? Well celebrate, then delete everything under _directory, copy all files from https://github.com/lucienhetu/my-mind?files=1 to _directory, run "hz serve _directory", the browse and navigate to http://127.0.0.1:8181/?id=nodes
 
 REFERENCES
-* http://horizon.io/docs/getting-started/#initialize-an-example-application
-* http://horizon.io/docs/getting-started/#start-the-server
+* Horizon > CLI : http://web.archive.org/web/20171116120650/http://horizon.io/docs/cli/
+* 
