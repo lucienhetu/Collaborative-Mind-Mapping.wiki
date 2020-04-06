@@ -9,6 +9,10 @@ MIDDLE TIER: node.js + Horizon (act as expose API/functions to front-end applica
 
 FRONT-END: Javascript + HTML
 
+R E Q U I R E M E N T S
+
+Memory: minimum 2 Go (ref: https://rethinkdb.com/docs/memory-usage/)
+
 D E P L O Y.  T H E.   C O M P O N E N T S.
 
 (These instructions are written for Windows)
