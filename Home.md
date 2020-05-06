@@ -46,6 +46,6 @@ everything is working? Well celebrate, then delete everything under _directory, 
 REFERENCES
 * Horizon : https://github.com/rethinkdb/horizon-docs
 * Horizon > CLI : http://web.archive.org/web/20171116120650/http://horizon.io/docs/cli/
-* RethinkDB : https://rethinkdb.com/docs/start-a-server/
+* RethinkDB : https://rethinkdb.com/docs/
 
 Note to self: add instruction for OSes other than windows - https://rethinkdb.com/docs/install/, ...)
