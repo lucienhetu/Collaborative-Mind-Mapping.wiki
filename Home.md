@@ -14,8 +14,9 @@ GETTING STARTED
 ## D E P L O Y.  T H E.   C O M P O N E N T S.
 
 ### Ubuntu
-https://ubuntu.com/download/server
-...
+Install OS : https://ubuntu.com/download/server
+2. ...
+
 ###Windows
 
 **Install node.js**
