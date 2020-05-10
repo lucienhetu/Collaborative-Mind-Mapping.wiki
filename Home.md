@@ -3,9 +3,9 @@ GETTING STARTED
 
 ## O V E R V I E W
 
-* BACK-END: rethinkDB (realtime database JSON-based)
-* MIDDLE TIER: node.js + Horizon (act as expose API/functions to front-end application)
-* FRONT-END: Javascript + HTML
+* Back-end: rethinkDB (realtime database JSON-based)
+* Middle-tier: node.js + Horizon (act as expose API/functions to front-end application)
+* Front-end: Javascript + HTML
 
 ## R E Q U I R E M E N T S
 
@@ -14,17 +14,14 @@ GETTING STARTED
 ## D E P L O Y.  T H E.   C O M P O N E N T S.
 
 ### Ubuntu
-Install OS : https://ubuntu.com/download/server
-2. ...
+**Install OS** : https://ubuntu.com/download/server
+**The rest** : ...
 
 ###Windows
 
-**Install node.js**
-If you are here, you know how.
+**Install node.js** : If you are here, you know how.
 
-**Install RethinkDB**
-
-Download the installation package for Windows, go through all the questions of the wizard. Once the installation is complete, move rethinkdb.exe under c:\Windows.
+**Install RethinkDB**: Download the installation package for Windows, go through all the questions of the wizard. Once the installation is complete, move rethinkdb.exe under c:\Windows.
 
 **Install Horizon using node.js**
 - Open a command line and run "npm install -g horizon"
