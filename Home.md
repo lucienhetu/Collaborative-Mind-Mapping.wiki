@@ -1,19 +1,22 @@
 GETTING STARTED
 ===========
 
-O V E R V I E W
+# O V E R V I E W
 
 * BACK-END: rethinkDB (realtime database JSON-based)
 * MIDDLE TIER: node.js + Horizon (act as expose API/functions to front-end application)
 * FRONT-END: Javascript + HTML
 
-R E Q U I R E M E N T S
+# R E Q U I R E M E N T S
 
 * Memory: minimum 2 Go (ref: https://rethinkdb.com/docs/memory-usage/)
 
-D E P L O Y.  T H E.   C O M P O N E N T S.
+# D E P L O Y.  T H E.   C O M P O N E N T S.
 
-(These instructions are written for Windows)
+## Ubuntu
+https://ubuntu.com/download/server
+...
+##Windows
 
 **Install node.js**
 If you are here, you know how.
