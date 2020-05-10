@@ -15,7 +15,8 @@ GETTING STARTED
 
 ### Ubuntu
 **Install OS** : https://ubuntu.com/download/server
-**The rest** : ...
+
+**Install rethinkDB** : https://rethinkdb.com/docs/install/ubuntu/
 
 ###Windows
 
