@@ -24,6 +24,8 @@ GETTING STARTED
 
 **Install Horizon** : sudo npm install -g horizon
 
+**(optionally - if you are planning on running over a port under 1024, like 80 or 443, run "sudo setcap cap_net_bind_service=+ep `readlink -f \`which node\``")
+
 ### Windows
 
 **Install node.js** : If you are here, you know how.
