@@ -14,9 +14,15 @@ GETTING STARTED
 ## D E P L O Y.  T H E.   C O M P O N E N T S.
 
 ### Ubuntu
+**(optionally - if you are planning on installing in virtual machine, I recommend VMware Workstation Player)
+
 **Install OS** : https://ubuntu.com/download/server
 
 **Install rethinkDB** : https://rethinkdb.com/docs/install/ubuntu/
+
+**Install node.js** : https://github.com/nodesource/distributions/blob/master/README.md#debinstall
+
+**Install Horizon** : sudo npm install -g horizon
 
 ###Windows
 
