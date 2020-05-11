@@ -26,6 +26,10 @@ GETTING STARTED
 
 **(optionally - if you are planning on running over a port under 1024, like 80 or 443, run "sudo setcap cap_net_bind_service=+ep `readlink -f \`which node\``")
 
+**Copy files** : download the files of a version directory from https://github.com/lucienhetu/my-mind?files=1 to your local system
+
+**Start the server** : "cd" to the folder where the files were downloaded, then run "hz serve" 
+
 ### Windows
 
 **Install node.js** : If you are here, you know how.
