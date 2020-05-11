@@ -24,7 +24,7 @@ GETTING STARTED
 
 **Install Horizon** : sudo npm install -g horizon
 
-###Windows
+### Windows
 
 **Install node.js** : If you are here, you know how.
 
