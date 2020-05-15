@@ -55,19 +55,23 @@ GETTING STARTED
 
 everything is working? Well celebrate, then delete everything under _directory, copy all files from https://github.com/lucienhetu/my-mind?files=1 to _directory, run "hz serve _directory", the browse and navigate to http://127.0.0.1:8181/?id=nodes
 
-==========
+### ==========
 Debug notes
 
-BUG
+
 Symptom: page never stop loading 
+
+
 Diagnostic: 
-press X to stop webpage loading, 
-open web console, the follwing msg is displayed :Loading failed for the <script> with source “https://192.168.207.129/horizon/horizon.js”.
+* press X to stop webpage loading, 
+* open web console, the follwing msg is displayed :Loading failed for the <script> with source “https://192.168.207.129/horizon/horizon.js”.
+
 Solution:
-stop hz process
-run rethinkdb
-run hz serve --start-rethinkdb no
-===========
+* stop hz process
+* run rethinkdb
+* run hz serve --start-rethinkdb no
+
+### ==========
 
 REFERENCES
 * Horizon : https://github.com/rethinkdb/horizon-docs
