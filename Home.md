@@ -4,7 +4,7 @@ GETTING STARTED
 ## O V E R V I E W
 
 * Back-end: rethinkDB (realtime database JSON-based)
-* Middle-tier: node.js + Horizon (act as expose API/functions to front-end application)
+* Middle-tier: node.js + Horizon (expose a websocket API to front-end application)
 * Front-end: Javascript + HTML
 
 ## R E Q U I R E M E N T S
