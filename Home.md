@@ -34,7 +34,7 @@ GETTING STARTED
 
 **Install node.js** : If you are here, you know how.
 
-**Install RethinkDB**: Download the installation package for Windows, go through all the questions of the wizard. Once the installation is complete, move rethinkdb.exe under c:\Windows.
+**Install RethinkDB**: Download the installation package for Windows (an non-official of 2.4 is available at https://github.com/srh/rethinkdb/releases/download/v2.4.0-srh-win-1/rethinkdb-v2.4.0-srh-win-1-Release_x64.zip), go through all the questions of the wizard. Once the installation is complete, move rethinkdb.exe under c:\Windows.
 
 **Install Horizon using node.js**
 - Open a command line and run "npm install -g horizon"
