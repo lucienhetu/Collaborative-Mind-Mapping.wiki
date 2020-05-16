@@ -11,7 +11,7 @@ GETTING STARTED
 
 * Memory: minimum 2 Go (ref: https://rethinkdb.com/docs/memory-usage/)
 
-## D E P L O Y.  T H E.   C O M P O N E N T S.
+## D E P L O Y.   T H E.    C O M P O N E N T S.
 
 ### Ubuntu
 **(optionally - if you are planning on installing in virtual machine, I recommend VMware Workstation Player)
@@ -54,6 +54,10 @@ GETTING STARTED
 -Open a browser and navigate to http://127.0.0.1/8181, a scrolling message will/should appear.
 
 everything is working? Well celebrate, then delete everything under _directory, copy all files from https://github.com/lucienhetu/my-mind?files=1 to _directory, run "hz serve _directory", the browse and navigate to http://127.0.0.1:8181/?id=nodes
+
+## Configure Authentication
+- A bit of this : https://auth0.com/docs/connections/identity-providers-social
+- A bit of that : config.toml & secret.toml
 
 ### ==========
 Debug notes
