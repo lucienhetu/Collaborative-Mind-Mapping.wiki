@@ -55,7 +55,7 @@ GETTING STARTED
 
 everything is working? Well celebrate, then delete everything under _directory, copy all files from https://github.com/lucienhetu/my-mind?files=1 to _directory, run "hz serve _directory", the browse and navigate to http://127.0.0.1:8181/?id=nodes
 
-## Configure Authentication
+## Configure Authentication (v0.5 and later)
 - A bit of this : https://auth0.com/docs/connections/identity-providers-social
 - A bit of that : config.toml & secret.toml
 
