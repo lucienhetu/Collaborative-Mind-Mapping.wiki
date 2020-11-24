@@ -72,6 +72,7 @@ Web
 
 `exit 0`
 
+- Run `sudo chmod +x /etc/rc.local`
 
 ### ==========
 Debug notes
