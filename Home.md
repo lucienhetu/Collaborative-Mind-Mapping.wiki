@@ -66,11 +66,11 @@ BD
 Web
 - Add the following to /etc/rc.local
 
-`#!/bin/bash
+`#!/bin/bash`
 
-/sbin/runuser collab -s /bin/bash -c "hz serve /home/collab"
+`/sbin/runuser insertUserNameHere -s /bin/bash -c "hz serve /home/insertUserNameHere"
 
-exit 0`
+`exit 0`
 
 
 ### ==========
