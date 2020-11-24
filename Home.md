@@ -65,8 +65,11 @@ BD
 
 Web
 - Add the following to /etc/rc.local
+
 `#!/bin/bash
+
 /sbin/runuser collab -s /bin/bash -c "hz serve /home/collab"
+
 exit 0`
 
 
