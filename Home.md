@@ -62,11 +62,13 @@ everything is working? Well celebrate, then delete everything under _directory, 
 ## Run services in the background
 BD
 - Follow the instructions [here](https://rethinkdb.com/docs/start-on-startup/)
+
 Web
 - Add the following to /etc/rc.local
 `#!/bin/bash
 /sbin/runuser collab -s /bin/bash -c "hz serve /home/collab"
 exit 0`
+
 
 ### ==========
 Debug notes
