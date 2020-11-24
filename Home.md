@@ -68,7 +68,7 @@ Web
 
 `#!/bin/bash`
 
-`/sbin/runuser insertUserNameHere -s /bin/bash -c "hz serve /home/insertUserNameHere"
+`/sbin/runuser insertUserNameHere -s /bin/bash -c "hz serve /home/insertUserNameHere"`
 
 `exit 0`
 
