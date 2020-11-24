@@ -59,7 +59,7 @@ everything is working? Well celebrate, then delete everything under _directory, 
 - A bit of this : https://auth0.com/docs/connections/identity-providers-social
 - A bit of that : config.toml & secret.toml
 
-## Run services in background
+## Run services in the background
 BD
 - Follow the instructions [here](https://rethinkdb.com/docs/start-on-startup/)
 Web
