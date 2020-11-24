@@ -59,6 +59,15 @@ everything is working? Well celebrate, then delete everything under _directory, 
 - A bit of this : https://auth0.com/docs/connections/identity-providers-social
 - A bit of that : config.toml & secret.toml
 
+## Run services in background
+BD
+- Follow the instructions [here](https://rethinkdb.com/docs/start-on-startup/)
+Web
+- Add the following to /etc/rc.local
+`#!/bin/bash
+/sbin/runuser collab -s /bin/bash -c "hz serve /home/collab"
+exit 0`
+
 ### ==========
 Debug notes
 
